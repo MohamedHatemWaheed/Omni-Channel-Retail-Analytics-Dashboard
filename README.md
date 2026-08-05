@@ -35,12 +35,8 @@ The goal of this project was to:
 
 # 📊 Dashboard Preview
 
-> Add a screenshot of your dashboard here.
 
-```markdown
-![Dashboard Preview](images/dashboard_preview.png)
-```
-
+[![Dashboard Demo](Project_screenshots/dashboard.png)](Project_screenshots/dashboard_demo.mp4)
 ---
 
 # 📈 Dashboard Features
@@ -202,12 +198,9 @@ The project follows a **Galaxy Schema** to support multiple fact tables while ma
 - All fact tables connect through shared dimensions.
 - Single-direction relationships were used to prevent ambiguous filtering.
 
-> Add your Model View screenshot here.
 
-```markdown
-![Data Model](images/data_model.png)
-```
 
+![Data Model](Project_screenshots/Data_Model_Galaxy_Schema.png)
 ---
 
 # 🧹 Data Cleaning
