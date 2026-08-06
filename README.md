@@ -287,24 +287,6 @@ DIVIDE(
 - Power BI Service
 - Excel
 
----
-
-# 📁 Repository Structure
-
-```
-├── Dashboard/
-│   └── Retail_Analytics.pbix
-│
-├── Images/
-│   ├── dashboard_preview.png
-│   └── data_model.png
-│
-├── Documentation/
-│   ├── Data_Dictionary.md
-│   └── Executive_Insights.pdf
-│
-└── README.md
-```
 
 ---
 
